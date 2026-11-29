@@ -41,7 +41,7 @@ name: Check Spelling
 # on:
 #   push:
 #     ...
-#   pull_request_target:
+#   pull_request:
 #     ...
 # jobs:
 #   # you only want the spelling job, all others should be omitted
@@ -50,7 +50,7 @@ name: Check Spelling
 #     # remove `experimental_apply_changes_via_bot: 1`
 #     ... otherwise, adjust the `with:` as you wish
 
-# on.pull_request(_target).edited is only needed for with.check_commit_messages: title | description
+# on.pull_request.edited is only needed for with.check_commit_messages: title | description
 
 on:
   push:
@@ -58,7 +58,7 @@ on:
       - '**'
     tags-ignore:
       - '**'
-  pull_request_target:
+  pull_request:
     branches:
       - '**'
     types:
