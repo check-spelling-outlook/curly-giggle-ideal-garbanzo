@@ -32,7 +32,7 @@ jobs:
     steps:
       - name: Dispatch
         id: dispatch
-        uses: check-spelling/check-spelling@prerelease
+        uses: check-spelling-sandbox/check-spelling@prerelease
         with:
           spell_check_this: check-spelling/spell-check-this@prerelease
           task: followup
@@ -50,7 +50,7 @@ jobs:
     if: ${{ needs.dispatcher.outputs.followup && contains(needs.dispatcher.outputs.trigger, 'pull_request') }}
     steps:
       - name: Report
-        uses: check-spelling/check-spelling@prerelease
+        uses: check-spelling-sandbox/check-spelling@prerelease
         with:
           spell_check_this: check-spelling/spell-check-this@prerelease
           task: ${{ needs.dispatcher.outputs.followup }}
@@ -69,7 +69,7 @@ jobs:
       security-events: write
     steps:
       - name: Report
-        uses: check-spelling/check-spelling@prerelease
+        uses: check-spelling-sandbox/check-spelling@prerelease
         with:
           spell_check_this: check-spelling/spell-check-this@prerelease
           task: ${{ needs.dispatcher.outputs.followup }}
