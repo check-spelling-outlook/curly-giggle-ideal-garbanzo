@@ -54,8 +54,8 @@ name: Check Spelling
 
 on:
   push:
-    branches:
-      - '**'
+    branches-ignore:
+      - 'gh-readonly-queue/**'
     tags-ignore:
       - '**'
   pull_request:
