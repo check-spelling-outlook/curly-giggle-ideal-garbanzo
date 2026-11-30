@@ -61,7 +61,7 @@
 \.psd$
 \.pyc$
 \.pylintrc$
-\.qm$
+^\.qm$
 \.s$
 \.sig$
 \.so$
