@@ -56,7 +56,6 @@ jobs:
           task: ${{ needs.dispatcher.outputs.followup }}
           experimental_apply_changes_via_bot: 1
           run-id: ${{ github.event.workflow_run.id }}
-          use_sarif: 1
 
   push:
     name: Report (Push)
